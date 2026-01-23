@@ -1,0 +1,21 @@
+node_modules/
+src/public/output/*.json
+# dependencies
+node_modules/
+
+# output json files (generated)
+src/public/output/*.json
+
+# system files
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# env files
+.env
+.env.*
